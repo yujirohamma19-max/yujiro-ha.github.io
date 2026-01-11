@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalimantan: Rumah Hutan Tertua</title>
+
+<meta name="description" content="Kalimantan: Hutan hujan tertua dunia, rumah orangutan, Dayak, sungai besar, lahan gambut, dan konflik konservasi.">
+<meta name="author" content="Yujiro Ha">
+
+<!-- Font & Favicon -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4143/4143598.png">
+
+<style>
+html{scroll-behavior:smooth;}
+:root{
+  --bg:#fafff7;--text:#0d1b1e;--primary:#0a6b4f;--secondary:#107c5e;--card:#ffffff;
+}
+body.dark{--bg:#0d1b1e;--text:#e1f6ec;--primary:#35d0a1;--secondary:#31b088;--card:#1b2a2e;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body{background:var(--bg);color:var(--text);line-height:1.7;transition:.3s;}
+header{height:80vh;background:url('https://images.unsplash.com/photo-1498069297595-8f1d70b87c82?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;color:white;}
+header h1{font-size:50px;text-shadow:0 4px 8px rgba(0,0,0,.6);}
+header p{margin-top:10px;font-size:20px;}
+nav{position:sticky;top:0;background:var(--primary);padding:12px 20px;color:white;display:flex;justify-content:space-between;align-items:center;z-index:50;}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:15px;}
+nav a:hover{opacity:.8;}
+.menu{display:flex;}
+.hamburger{display:none;cursor:pointer;font-size:25px;}
+.container{max-width:1000px;margin:auto;padding:30px;}
+section{margin-bottom:50px;padding:20px;background:var(--card);border-radius:10px;box-shadow:0 5px 20px rgba(0,0,0,.08);opacity:0;transform:translateY(30px);transition:.6s;}
+section.show{opacity:1;transform:translateY(0);}
+h2{margin-bottom:15px;color:var(--primary);}
+ul{margin-left:20px;margin-bottom:10px;}
+footer{text-align:center;padding:25px;background:var(--secondary);color:white;}
+#topBtn{position:fixed;bottom:25px;right:25px;padding:12px 16px;border:none;background:var(--secondary);color:white;border-radius:8px;cursor:pointer;display:none;}
+.toggle{cursor:pointer;padding:6px 12px;background:white;color:var(--primary);font-weight:bold;border-radius:5px;border:none;}
+img{max-width:100%;border-radius:10px;}
+.slider{position:relative;overflow:hidden;border-radius:10px;margin-bottom:15px;}
+.slides{display:flex;transition:.5s;}
+.slide{min-width:100%;transition:.5s;}
+@media(max-width:800px){.menu{display:none;flex-direction:column;background:var(--primary);position:absolute;right:0;top:50px;width:200px;padding:10px;}.menu a{margin:8px 0;}.hamburger{display:block;}}
+</style>
+</head>
+<body>
+
+<header role="img" aria-label="Hutan Kalimantan hijau lebat">
+ <div>
+   <h1>Kalimantan: Paru-paru Dunia</h1>
+   <p>Rumah Hutan Tertua, Satwa Endemik, Adat Dayak, dan Jejak Purba</p>
+ </div>
+</header>
+
+<nav>
+ <strong>KALIMANTAN</strong>
+ <div class="hamburger" onclick="toggleMenu()">☰</div>
+ <div class="menu" id="nav-menu">
+   <a href="#pulau">Pulau</a><a href="#hutan">Hutan</a>
+   <a href="#satwa">Satwa</a><a href="#sungai">Sungai</a>
+   <a href="#gambut">Gambut</a><a href="#purba">Purba</a>
+   <a href="#adat">Adat</a><a href="#konflik">Konflik</a>
+   <a href="#harapan">Harapan</a>
+ </div>
+ <button id="mode" class="toggle">🌙</button>
+</nav>
+
+<div class="container">
+
+<section id="pulau">
+<h2>1. Pulau Raksasa dengan Peran Global</h2>
+<img src="https://images.unsplash.com/photo-1579873839925-3c2de6d06714?auto=format&fit=crop&w=1000&q=80" alt="Peta Kalimantan">
+<p>Kalimantan termasuk pulau terbesar ke-3 di dunia (±743.330 km²) dan menampung salah satu hutan hujan tropis tertua, diperkirakan berumur lebih dari 140 juta tahun. Hutan ini menyimpan lebih dari 15.000 spesies tumbuhan, sekitar 3.000 endemik, artinya tidak ada di tempat lain di bumi.</p>
+</section>
+
+<section id="hutan">
+<h2>2. Hutan Tropis yang Menjadi Paru-Paru Dunia</h2>
+<div class="slider" id="sliderHutan">
+  <div class="slides">
+    <img class="slide" src="https://images.unsplash.com/photo-1587532393363-8fdcf5d0a882?auto=format&fit=crop&w=1000&q=80" alt="Hutan Kalimantan">
+    <img class="slide" src="https://images.unsplash.com/photo-1591189689501-3ccf055e7462?auto=format&fit=crop&w=1000&q=80" alt="Kanopi hutan">
+  </div>
+</div>
+<p>Kalimantan menyimpan sekitar 6% cadangan karbon bumi, diperkirakan lebih dari 200 miliar ton CO₂ tersimpan di vegetasi dan tanahnya. Ekosistemnya termasuk yang paling kompleks di tropika. Kanopi bertingkat 5 lapis menciptakan microhabitat untuk serangga, burung, mamalia, hingga lumut dan jamur.</p>
+</section>
+
+<section id="satwa">
+<h2>3. Satwa Endemik dan Peran Ekologisnya</h2>
+<div style="display:flex;flex-wrap:wrap;gap:15px;margin-bottom:15px;">
+  <img src="https://images.unsplash.com/photo-1581349488349-34b1cf6c0bda?auto=format&fit=crop&w=400&q=80" style="width:48%;" alt="Orangutan Kalimantan">
+  <img src="https://images.unsplash.com/photo-1611095973510-ef63bb23d71b?auto=format&fit=crop&w=400&q=80" style="width:48%;" alt="Bekantan di rawa gambut">
+</div>
+<ul>
+<li><strong>Orangutan Kalimantan</strong>: Populasi ~50.000, hilang >50% dalam 60 tahun, menebar biji hingga km dari pohon induk.</li>
+<li><strong>Bekantan</strong>: Hidup di rawa gambut, endemik Kalimantan, sensitif terhadap kualitas air.</li>
+<li><strong>Pesut Mahakam</strong>: Lumba-lumba air tawar, pop <100, indikator kesehatan sungai.</li>
+</ul>
+<p>Kehilangan salah satu spesies kunci dapat meruntuhkan keseimbangan rantai makanan.</p>
+</section>
+
+<section id="sungai">
+<h2>4. Sungai: Jalan Raya dan Jalur Sejarah</h2>
+<img src="https://images.unsplash.com/photo-1574767518037-4f20a8d8f32f?auto=format&fit=crop&w=1000&q=80" alt="Sungai Kapuas">
+<p>Sungai Kapuas (1.143 km), Mahakam, dan Barito bukan hanya jalur air, tetapi transporter nutrisi, penyeimbang temperatur, dan koridor migrasi satwa. Bagi Dayak & Banjar, sungai juga ruang budaya: pasar terapung, ritual air, dan transportasi antardesa.</p>
+</section>
+
+<section id="gambut">
+<h2>5. Lahan Gambut: Raksasa Karbon yang Rapuh</h2>
+<img src="https://images.unsplash.com/photo-1579043510166-1faab7f63aa6?auto=format&fit=crop&w=1000&q=80" alt="Lahan gambut Kalimantan">
+<p>Luas gambut Kalimantan ~6,3 juta hektar. Tersusun dari tumbuhan mati ribuan tahun, dapat menyimpan 10x karbon dibanding hutan biasa. Bila terbakar, menjadi bom karbon. Kebakaran 2015 melepaskan polusi setara emisi gabungan Jepang & Jerman.</p>
+</section>
+
+<section id="purba">
+<h2>6. Manusia Purba di Kalimantan</h2>
+<img src="https://images.unsplash.com/photo-1582560479212-93853e62c7d8?auto=format&fit=crop&w=1000&q=80" alt="Lukisan gua Kalimantan">
+<p>Di Gua Lubang Jeriji Saleh ditemukan lukisan hewan >40.000 tahun, kemungkinan tertua di dunia. Penelitian DNA menunjukkan leluhur Dayak terkait Austronesia Taiwan, populasi prasejarah Asia Tenggara, hingga garis keturunan purba yang punah.</p>
+</section>
+
+<section id="adat">
+<h2>7. Masyarakat Adat dan Kearifan Ekologi</h2>
+<img src="https://images.unsplash.com/photo-1606919284023-c79b1df7f9d0?auto=format&fit=crop&w=1000&q=80" alt="Suku Dayak">
+<p>Dayak melakukan ladang berpindah terencana, menunggu tanah pulih 10–15 tahun, menetapkan hutan larangan, sumber air, dan bukit keramat. Hutan dianggap roh penjaga kehidupan, bukan komoditas.</p>
+</section>
+
+<section id="konflik">
+<h2>8. Konflik Konservasi: Alam vs Ekonomi</h2>
+<img src="https://images.unsplash.com/photo-1594021894942-580e8d6dfb05?auto=format&fit=crop&w=1000&q=80" alt="Perkebunan sawit Kalimantan">
+<p>Konflik akibat sawit (~10 juta ha), pertambangan batubara, perburuan satwa, dan pembangunan jalan. Pemerintah, investor, dan kurangnya partisipasi lokal memicu tekanan ekosistem.</p>
+</section>
+
+<section id="harapan">
+<h2>9-10. Harapan dan Masa Depan</h2>
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80" alt="Hutan Kalimantan masa depan">
+<p>Taman nasional, rehabilitasi satwa (BOS, IAR, WWF), wilayah kelola adat, wisata ekologi, pemantauan satelit & drone. Konsistensi upaya = Kalimantan hijau, satwa bebas, sungai jernih, generasi masa depan tetap memiliki rumah alam.</p>
+</section>
+
+</div>
+
+<footer>© 2026 | Cinta Kalimantan 🌿 | Dibuat oleh Yujiro Ha</footer>
+<button id="topBtn">▲</button>
+
+<script>
+// Scroll reveal
+const sections=document.querySelectorAll("section");
+const reveal=()=>sections.forEach(s=>{if(s.getBoundingClientRect().top<window.innerHeight-100)s.classList.add("show");});
+window.addEventListener("scroll",reveal); reveal();
+
+// Back to top
+const btn=document.getElementById("topBtn");
+window.addEventListener("scroll",()=>btn.style.display=window.scrollY>300?"block":"none");
+btn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+
+// Dark mode
+const toggle=document.getElementById("mode");
+toggle.onclick=()=>{document.body.classList.toggle("dark"); toggle.textContent=document.body.classList.contains("dark")?"☀️":"🌙";};
+
+// Mobile menu
+function toggleMenu(){ const m=document.getElementById("nav-menu"); m.style.display=m.style.display==="flex"?"none":"flex"; }
+document.querySelectorAll('#nav-menu a').forEach(link=>{link.onclick=()=>{if(window.innerWidth<800){document.getElementById("nav-menu").style.display="none";}}});
+
+// Simple slider for hutan
+let indexHutan=0;
+const slidesHutan=document.querySelectorAll('#sliderHutan .slide');
+setInterval(()=>{
+  slidesHutan[indexHutan].style.display='none';
+  indexHutan=(indexHutan+1)%slidesHutan.length;
+  slidesHutan[indexHutan].style.display='block';
+},4000);
+slidesHutan.forEach(s=>s.style.display='none');
+slidesHutan[0].style.display='block';
+</script>
+
+</body>
+</html>
